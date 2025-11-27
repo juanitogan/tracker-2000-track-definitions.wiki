@@ -1,0 +1,28 @@
+Features you'd expect in any program but missing here.
+In other words, this is to remind myself how to use (not use) this program.
+
+- No cursor even though this is a linear editor (you know, like a text editor is linear).
+  - Thus, no cursor left/right/insert/delete keyboard shortcuts either.  And, especially, no shortcuts for typing in track pieces (fortunately the "sentences" are pretty short, meaning drag-n-drop is not too painful once you get the hang of dropping on sides of a piece to insert on that side of it.).
+
+- No keyboard shortcuts for toolbar commands.
+  - Namely, not having ANY shortcuts for select, pan (move origin), and node edit (move a point) is painful.
+    Some menu commands have keyboard shortcuts... but, meh, these are defaults and/or not used much (not needed).
+    (The arrow keys are sometimes shortcuts for zoom, tab-switching, or scrolling,
+    but that is purely accidental depending on which widget you left the focus on.)
+
+- Cannot create and/or resize rectangles by entering dimensions (except in the New Room Wizard).
+
+- No undo for drawing (just track editing... I think).
+  - Undo, where it does exist, is only 8 or 9 deep.
+
+- The grid-size editors on the toolbar are not obvious or well documented.
+  - They are the number of grid points per meter (or foot, depending on Metric setting in Options menu).
+  - They require Enter or Tab to set the new value after editing (rather than set value on change or focus loss).
+
+- You cannot scroll the track sections window with the mouse wheel.
+  (Or mouse-wheel anything except basic controls that have it built-in.)
+
+- No right-mouse-button anything.
+
+- Cannot set offsets for parts (for, like, single lane on lane 2), or lanes (chicane parts).
+  - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
