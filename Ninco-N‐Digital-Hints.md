@@ -94,5 +94,11 @@ If you have snow pieces, yes, use these!  If you want.  They are fun (and a bett
 
 If you also have an analog powerbase (who doesn't?) put a second analog track inside the digital track.
 
+### Making custom track lengths
+
+Here's a guide on how to cut track for custom lengths:
+
+https://www.slotforum.com/threads/cut-slot-tracks.206659
+
 
 ((TODO: add link to digital racing/club rules))
