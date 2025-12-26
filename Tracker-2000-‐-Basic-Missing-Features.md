@@ -28,6 +28,10 @@ In other words, this is to remind one how to use -- or not use -- this program.
   - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
   - TODO: Investigate using Freeform parts more as it may help resolve some of these things.
 
+- The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
+
+- If the zoom sliders do not go high enough.  You can, however, type in a higher number.
+
 ## Critically missing from the help file
 
 - The Define Tab help does not tell you that to hide the default lane lines, set the Lane Distance to 0 cm.  This is useful for crossovers and chicanes and other unusual pieces.
