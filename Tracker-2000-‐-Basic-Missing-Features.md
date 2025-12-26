@@ -30,7 +30,7 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
 
-- If the zoom sliders do not go high enough.  You can, however, type in a higher number.
+- The zoom sliders do not go high enough.  You can, however, type in a higher number.
 
 ## Critically missing from the help file
 
