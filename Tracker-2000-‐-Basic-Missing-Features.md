@@ -1,5 +1,5 @@
 Features you'd expect in any program but missing here.
-In other words, this is to remind myself how to use (not use) this program.
+In other words, this is to remind one how to use -- or not use -- this program.
 
 - No cursor even though this is a linear editor (you know, like a text editor is linear).
   - Thus, no cursor left/right/insert/delete keyboard shortcuts either.  And, especially, no shortcuts for typing in track pieces (fortunately the "sentences" are pretty short, meaning drag-n-drop is not too painful once you get the hang of dropping on sides of a piece to insert on that side of it.).
@@ -24,5 +24,10 @@ In other words, this is to remind myself how to use (not use) this program.
 
 - No right-mouse-button anything.
 
-- Cannot set offsets for parts (for, like, single lane on lane 2), or lanes (chicane parts).
+- Cannot set offsets for parts (for example, a single lane on lane 2), or lanes (chicane parts).
   - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
+  - TODO: Investigate using Freeform parts more as it may help resolve some of these things.
+
+## Critically missing from the help file
+
+- The Define Tab help does not tell you that to hide the default lane lines, set the Lane Distance to 0 cm.  This is useful for crossovers and chicanes and other unusual pieces.
