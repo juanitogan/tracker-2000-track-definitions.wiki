@@ -6,9 +6,8 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - No keyboard shortcuts for toolbar commands.
   - Namely, not having ANY shortcuts for select, pan (move origin), and node edit (move a point) is painful.
-    Some menu commands have keyboard shortcuts... but, meh, these are defaults and/or not used much (not needed).
-    (The arrow keys are sometimes shortcuts for zoom, tab-switching, or scrolling,
-    but that is purely accidental depending on which widget you left the focus on.)
+  - Some menu commands have keyboard shortcuts... but, meh, these are defaults and/or not used much (not needed).
+  - (The arrow keys are sometimes shortcuts for zoom, tab-switching, or scrolling, but that is purely accidental depending on which widget you left the focus on.)
 
 - Cannot create and/or resize rectangles by entering dimensions (except in the New Room Wizard).
 
@@ -26,11 +25,15 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - Cannot set offsets for parts (for example, a single lane on lane 2), or lanes (chicane parts).
   - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
-  - TODO: Investigate using Freeform parts more as it may help resolve some of these things.
+  - Using Freeform parts works well for many unusual use cases, including offset parts.
+    - In defining the freeform's hot-spot width and height, you cannot give the hot spot an offset value -- only -x to x (if width is a negative value), and 0 to x (if width is a positive value) -- a very weird kludge.
+    - No left/right inventory option for freeforms either.  You can make freeform curves -- you just can't inventory them like curves.
 
 - The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
 
 - The zoom sliders do not go high enough.  You can, however, type in a higher number.
+
+- Insert Track adds only a 2-lane track -- even if you started with a 4-lane design (or higher).
 
 ## Critically missing from the help file
 
