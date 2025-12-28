@@ -100,5 +100,13 @@ Here's a guide on how to cut track for custom lengths:
 
 https://www.slotforum.com/threads/cut-slot-tracks.206659
 
+### Making bi-directional lane changers (for Oxigen and/or Scorpius system mods)
+
+⚠️ Do not use with N-Digital powerbase!
+
+https://slotdigital.com/viewtopic.php?f=43&t=10517
+
+https://www.slotforum.com/threads/doubt-lane-change-policar.211540/
+
 
 ((TODO: add link to digital racing/club rules))
