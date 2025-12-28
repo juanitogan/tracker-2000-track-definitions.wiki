@@ -11,7 +11,7 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - Cannot create and/or resize rectangles by entering dimensions (except in the New Room Wizard).
 
-- No undo for drawing (just track editing... I think).
+- No undo for track-parts drawing (just track-design editing).
   - Undo, where it does exist, is only 8 or 9 deep.
 
 - The grid-size editors on the toolbar are not obvious or well documented.
@@ -21,12 +21,12 @@ In other words, this is to remind one how to use -- or not use -- this program.
 - You cannot scroll the track sections window with the mouse wheel.
   (Or mouse-wheel anything except basic controls that have it built-in.)
 
-- No right-mouse-button anything.
+- No right-mouse-button anything (except lane-length info in the Designer, and cancel/end drawing tool in the Track Def Editor).
 
 - Cannot set offsets for parts (for example, a single lane on lane 2), or lanes (chicane parts).
   - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
-  - Using Freeform parts works well for many unusual use cases, including offset parts.
-    - In defining the freeform's hot-spot width and height, you cannot give the hot spot an offset value -- only -x to x (if width is a negative value), and 0 to x (if width is a positive value) -- a very weird kludge.
+  - Using Freeform parts works well for many unusual use cases, including offset parts (except that you cannot put borders on freeform parts).
+    - In defining the freeform's hot-spot width and height, you cannot give the hot spot an offset value -- only -x to x (if width is a negative value), and 0 to x (if width is a positive value) -- a very weird kludge versus just replacing width with x left and x right.
     - No left/right inventory option for freeforms either.  You can make freeform curves -- you just can't inventory them like curves.
 
 - The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
