@@ -1,4 +1,7 @@
+# Basic missing features
+
 Features you'd expect in any program but missing here.
+
 In other words, this is to remind one how to use -- or not use -- this program.
 
 - No cursor even though this is a linear editor (you know, like a text editor is linear).
@@ -23,6 +26,19 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - No right-mouse-button anything (except lane-length info in the Designer, and cancel/end drawing tool in the Track Def Editor).
 
+- The zoom sliders do not go high enough.  You can, however, type in a higher number.
+
+
+# Specific missing features
+
+## Main application
+
+- The toolbar for turning borders on and off could be **hugely** improved with 4 toolbar buttons instead of 3: Set Left, Unset Left, Set Right, Unset Right.  Furthermore, while "Inner" and "Outer" may be obvious for curves, these terms are not helpful at all when trying to set straights (confused further by track direction).  Inner/outer is an awkward workflow regardless.  The logic/workflow should be replaced by "Left" and "Right."
+
+- Insert Track adds only a 2-lane track -- even if you started with a 4-lane design (or higher).
+
+## Track Definitions Editor
+
 - Cannot set offsets for parts (for example, a single lane on lane 2), or lanes (chicane parts).
   - Left/right inventory only works for curves (and you cannot draw a 0-degree curve of some length [straights] to cheat it).
   - Using Freeform parts works well for many unusual use cases, including offset parts (except that you cannot put borders on freeform parts).
@@ -31,10 +47,11 @@ In other words, this is to remind one how to use -- or not use -- this program.
 
 - The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
 
-- The zoom sliders do not go high enough.  You can, however, type in a higher number.
+- Borders are mysteriously missing from Freeform parts even though they have a rectangular height and width.  Considering you can turn off borders per part, this is an odd feature to leave out for the freeform parts that could take borders.
 
-- Insert Track adds only a 2-lane track -- even if you started with a 4-lane design (or higher).
+- Likewise, borders could easily be enable for Interface parts when the two widths are the same... but then you might as well use a Straight part instead and call it an interface.
 
-## Critically missing from the help file
+
+# Critically missing from the help file
 
 - The Define Tab help does not tell you that to hide the default lane lines, set the Lane Distance to 0 cm.  This is useful for crossovers and chicanes and other unusual pieces.
