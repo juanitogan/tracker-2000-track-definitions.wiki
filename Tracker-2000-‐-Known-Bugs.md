@@ -19,8 +19,12 @@
 
 - Undo (Ctrl+Z) does nothing in the Track Definitions Editor but will, however, secretly undo anything you had open in the main editor before going into the Track Definitions Editor.
 
-- The Track Definitions Editor's grid is affected by the main Options > Metric setting, but you have no access to the main Metric setting in this mode.  At a minimum, it should have it's own metric setting.  Regardless, considering that all track part dimensions are metric (in the GUI at least), this grid could/should always be metric regardless of the main (room) setting.
+- The Track Def Editor's grid is affected by the main Options > Metric setting, but you have no access to the main Metric setting in this mode.  At a minimum, it should have it's own metric setting.  Regardless, considering that all track part dimensions are metric (in the GUI at least), this grid could/should always be metric regardless of the main (room) setting.
 
 - The Interface part type has no lane distance 1 and 2.
 
-- Ctrl+1 and Ctrl+2 will not change the pen color in the Track Definitions Editor if the focus is in the Part window (it only works in the data window) making it a fairly useless keyboard shortcut.
+- Ctrl+1 and Ctrl+2 will not change the pen color in the Track Def Editor if the focus is in the Part window (it only works in the data window) making it a fairly useless keyboard shortcut.
+
+- Track Def Editor grid setting is in cm but the coordinates in the status bar are in meters.  Also, the coordinates don't obey snapping.  It would be nice if it also displayed the distance between the last two nodes drawn (like the measuring tool's display).
+
+- In the Track Def Editor, I can't tell that Number of Lanes has any affect on anything.  The track designer lets you choose any number regardless of this setting.  Thus, one would think this then sets number of lanes auto-drawn in the part editor... but no.
