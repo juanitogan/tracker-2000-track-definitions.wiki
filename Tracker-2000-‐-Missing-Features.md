@@ -45,7 +45,9 @@ In other words, this is to remind one how to use -- or not use -- this program.
     - In defining the freeform's hot-spot width and height, you cannot give the hot spot an offset value -- only -x to x (if width is a negative value), and 0 to x (if width is a positive value) -- a very weird kludge versus just replacing width with x left and x right.
     - No left/right inventory option for freeforms either.  You can make freeform curves -- you just can't inventory them like curves.
 
-- The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position, such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] to snap there, then change the grid accordingly, possibly, for each line point.
+- The smallest grid setting in the Track Definitions Editor is 0.1 cm (1 mm).  Thus, in order to snap to a finer position (sub-mm), such as a lane at 4.45 cm, you need to set the grid to 4.45 x [___] and snap to it; then, change the grid accordingly for each node edit.
+
+- The smallest angle setting for curves is 0.25 degrees.  This is because angles are stored as a scaled integer (angle × 4; angle × 100 would have been more readable, useful, and just as easy to code for).
 
 - Borders are mysteriously missing from Freeform parts even though they have a rectangular height and width.  Considering you can turn off borders per part, this is an odd feature to leave out for the freeform parts that could take borders.
 
