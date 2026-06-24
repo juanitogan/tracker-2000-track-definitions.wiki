@@ -1615,9 +1615,11 @@ I noticed occasional bad data with this setup for some players in some races. Ty
     4.  Cars 4-8 will almost always send the correct data (meaning their lap gets counted correctly).
     5.  The above rules go out the window, per car, once a car glitches out. See next point. Indeed, on a later test it was observed that a car that could previously glitch would not glitch because I started testing with it set to car 6. Once I set it to Car 1, it glitched immediately.
         
-3.  Placing a car on the sensor’s dead strips is VERY bad. This can (not always) cause a car’s chip (and/or the sensor’s chip) to go into a glitch mode of sending less-predictable data with each stop on the sensor. It will send glitch data at the moment you place it on the sensor, at any later stop on the sensor, and (rarely) when picking it up off the sensor (or pushing it beyond the sensor). Thus, the same data packet is sometimes sent twice in a row depending on the scenario. This “less-predictable data” is (a) _always_ valid car data but not likely for your car, (b) it is _usually_ for another odd-numbered car if yours is odd, or even if yours is even, and (c) can _sometimes_ switch from odd to even and vice versa. Some numbers appear to be more likely than others once this glitch happens (such as car# + 2)… but that is not mapped out well as it is random enough to be deemed not worth the time to try to make sense of it.
+3.  Placing a car on the sensor’s dead strips is VERY bad. This can (but not always) cause a car’s chip (and/or the sensor’s chip) to go into a glitch mode of sending less-predictable data with each stop on the sensor. It will send glitch data at the moment you place it on the sensor, at any later stop on the sensor, and (rarely) when picking it up off the sensor (or pushing it beyond the sensor). Thus, the same data packet is sometimes sent twice in a row depending on the scenario. This “less-predictable data” is (a) _always_ valid car data but not likely for your car, (b) it is _usually_ for another odd-numbered car if yours is odd, or even if yours is even, and (c) can _sometimes_ switch from odd to even and vice versa. Some numbers appear to be more likely than others once this glitch happens (such as car# + 2)… but that is not mapped out well as it is random enough to be deemed not worth the time to try to make sense of it.
+
+    *   Furthermore, it has been later observed that there appears to be some correlation between any poor slotting (such as trying several times to slot), anywhere (on sensors or not), and bad data. This could not be reproduced outside racing conditions and is, thus, still unproven.
     
-4.  The Audi TT was entirely immune to glitching unless I assigned another car to the same controller and made it glitch first. This is the Scalextric C2506 Audi TT, N-Digital mk4? chip (smaller red plastic case), no lights, ferrite man removed, original motor (no markings).
+4.  The Audi TT was entirely immune to glitching (as car 4; somewhat immune as car 1 or 2) unless I assigned another car to the same controller (car 4) and made it glitch first. This is the Scalextric C2506 Audi TT, N-Digital mk4? chip (smaller red plastic case), no lights, ferrite man removed, original motor (no markings). A Ninco Subaru Impreza (mk2 chip?) also proved nearly immune when it is car 4, as well as when it is car 6, thus, probably not the TT's motor but peculiarities of the chip and/or controller slot.
     
 5.  In addition to the above, a separate-but-similar issue has also been observed during racing. If two cars hit the sensor dead strips at about the same time, in separate lanes (of course), the data packet for one of the cars may be sent twice (~400ms later). Thus far, it has been observed that it is the lane-2 car (left-hand lane) that gets sent twice—not mattering if it is the lead car or not (pushing the other car ~800ms back in total if it was not the lead car). This double-data glitch is especially annoying because it makes the leaderboard unreliable, usually much more often than the other glitches do (unless, of course, you set a minimum lap time of 450ms or higher—see points below as to why or why not do that).
 
@@ -1628,6 +1630,8 @@ I noticed occasional bad data with this setup for some players in some races. Ty
 **Thus:**
 
 *   Never place a car onto a dead strip… any dead strip!.. ever!
+
+*   Improve your reslotting technique to be simple and smooth: one and done.
     
 *   Do not use cars/controllers 1 and 2.
     
